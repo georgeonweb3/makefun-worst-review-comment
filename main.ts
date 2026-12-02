@@ -1,5 +1,5 @@
 // The Worst Review Comment, One Line — make.fun program/v1 entry (Node 22).
-// Tournament winner C (5-0), extra-mile variant shipped after H2H win.
+// Tournament winner C (5-0); extra-mile variant won H2H on brutality/truth ("didn't fix") and ships.
 // Writes the line to $MAKEFUN_OUTPUT_DIR/entry.txt (fallback /output).
 
 import { mkdirSync, readFileSync, renameSync, writeFileSync } from "node:fs";
